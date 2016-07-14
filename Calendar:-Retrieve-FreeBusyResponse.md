@@ -1,12 +1,7 @@
-### **Works for Exchange Server 2007 & 2010**
-Just Fill the required items
+**Note:** This works for Exchange Server 2007 & 2010
 
-**$host = '';<br>**
-**$username = '';<br>**
-**$password = '';<br>**
-**$user = '';<br>**
-<hr>
-<pre>
+```php
+<?php
 require_once('ExchangeWebServices.php');
 require_once('NTLMSoapClient.php');
 require_once('NTLMSoapClient/Exchange.php');
@@ -21,6 +16,9 @@ spl_autoload_register(
         }
 );
 
+//
+// FILL THESE IN WITH ACTUAL VALUES
+//
 $host = '';
 $username = ''; 
 $password = '';
