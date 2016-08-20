@@ -1,0 +1,1 @@
+The documentation for this project has moved to its new homepage at http://jamesarmes.com/php-ews. This wiki will be turned off at a point in the future.
